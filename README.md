@@ -99,6 +99,7 @@ The Markdown files have no special meaning to Grok. Create a Bot in the app, pas
 - **Copy-paste prompt** — [**Risk Register Manager**](templates/risk-register-manager.md) maintains decision-useful risks with evidence, movement, mitigations, owners, and escalation triggers.
 - **Copy-paste prompt** — [**Executive Briefing Editor**](templates/executive-briefing-editor.md) turns operating inputs into a concise, traceable weekly decision brief.
 - **Public share** — [**Harvey Specter**](https://x.ai/bot/lkkCqhC1jBFp6ouZOQd9m) researches leverage for a deal, renewal, or quote while keeping signatures and spending with the human. By [@liam_fallen](https://x.com/liam_fallen). [Source](https://x.com/liam_fallen/status/2093382733019939198)
+- **Public share** — [**Zambo Receipt Bot**](https://x.ai/bot/AXD8poR15Ozom1w8jJrcm) collects, verifies, and files tamper-evident Zambo receipts for every job a Grok Bot team or AI swarm runs, sends a nightly digest of proof links, and turns a finished job into one handover link a client or boss can inspect and Accept or Flag. By [@brennanzambo](https://x.com/brennanzambo). [Source](https://x.com/brennanzambo/status/2135363069932892355)
 
 ### Bot design and safety
 
